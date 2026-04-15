@@ -1,0 +1,11 @@
+version: '3.8'
+services:
+  stage-server:
+    build: .
+    container_name: stage_server_andrei
+    ports:
+      - "3000:3000"
+    environment:
+      - APP_ENV=development
+    restart: always
+    
